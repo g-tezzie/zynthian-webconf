@@ -250,7 +250,7 @@ textarea.input-zynthian {
     padding-right: 0.8em;
   }
 }
-@media (max-width: 990px) {
+@media (max-width: 991px) {
   .navbar-header {
     float: none;
   }
@@ -266,6 +266,7 @@ textarea.input-zynthian {
   }
   .navbar-nav {
     float: none!important;
+    background-color: #000000;
     margin: 7.5px -15px;
   }
   .navbar-nav > li {
